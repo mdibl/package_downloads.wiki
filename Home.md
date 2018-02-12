@@ -1,7 +1,6 @@
 ## Biocore Package Downloads Repos
 
-A repository to store scripts and configuration files used to create pipelines 
-to download external bioinformatics packages.
+A repository to create an automation to download external bioinformatics packages.
 
 ### Repos Organization 
 Each tool is a sub-directory that contains:
