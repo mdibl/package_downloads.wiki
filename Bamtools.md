@@ -10,6 +10,10 @@ From their site, BamTools has been migrated to a CMake-based build system. BamTo
  Note: To check is cmake is installed, run the following 
       command: cmake --version
 ```
+
+
+What it does:
+```
 Build BamTools
   * cd to the install root directory (path2/bamtools
   * mkdir build
@@ -24,3 +28,4 @@ There should be the bin/ , lib/ , and include/ subdirectories under the install 
  bamtools/bin
  bamtools/lib
  bamtools/include
+```
