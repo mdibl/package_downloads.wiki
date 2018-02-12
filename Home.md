@@ -18,7 +18,8 @@ In addition to tool directories, the following are found under the package's roo
 * runDownloadPackage.sh
 
 ### Getting Started
-* [[Installing the package|Installing-This-Package]]
+* [[Installing this package|Installing-This-Package]]
+* [[Tools Included | Tools-Included]]
 * [[Creating Package Downloads workflow | Creating-Package-Downloads-workflow]]
 
 ### Dependencies 
