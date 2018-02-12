@@ -4,7 +4,7 @@ Each tool/library package is a sub-directory with the following structure:
 2. The dependencies config file: dependencies.cfg
 3. The tool's main config file : tool_name_repos.cfg  
 
-The automation of the download/install of the following bioinformatics tools and Libraries are included with this package.
+This version includes the  automation of the download/install of the following bioinformatics tools and Libraries:
 
 1. [[bamtools |Bamtools]]  
 2. [[bedtools | Bedtools]]
