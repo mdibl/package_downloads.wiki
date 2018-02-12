@@ -1,6 +1,10 @@
 ## Biocore Package Downloads Repos
 
-A repository t0 creates automations that download external bioinformatics packages.
+A repository to create automations that download and Install external bioinformatics packages.
+For each installed package, this tool can be setup to run an automation that checks if a new version
+of the tool is release. As soon as it detect a new release of the tool, the automation will
+download and install it.
+
 
 ## What It Does
 
