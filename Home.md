@@ -1,6 +1,6 @@
 ## Biocore Package Downloads Repos
 
-A repository that creates automations to download external bioinformatics packages.
+A repository t0 creates automations that download external bioinformatics packages.
 
 ## What It Does
 
