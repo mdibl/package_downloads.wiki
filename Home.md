@@ -23,3 +23,6 @@ In addition to tool directories, the following are found under the package's roo
 ### Creating Package Downloads workflow
 
 ### Dependencies 
+1. git (tested with version 1.8.3.1)
+2. sh
+3. wget (tested with GNU Wget 1.14 built on linux-gnu)
