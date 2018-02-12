@@ -19,8 +19,8 @@ In addition to tool directories, the following are found under the package's roo
 
 ### Getting Started
 * [[Installing this package|Installing-This-Package]]
-* [[Tools Included | Tools-Included]]
-* [[Creating Package Downloads workflow | Creating-Package-Downloads-workflow]]
+* [[Bioinformatics packages Included | Bioinformatics-packages-Included]]
+* [[Creating A Package Download workflow | Creating-Package-Download-workflow]]
 
 ### Dependencies 
 1. git (tested with version 1.8.3.1)
