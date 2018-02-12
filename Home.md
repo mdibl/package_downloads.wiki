@@ -19,8 +19,7 @@ In addition to tool directories, the following are found under the package's roo
 
 ### Getting Started
 * [[Installing the package|Installing-This-Package]]
-
-### Creating Package Downloads workflow
+* [[Creating Package Downloads workflow | Creating-Package-Downloads-workflow]]
 
 ### Dependencies 
 1. git (tested with version 1.8.3.1)
