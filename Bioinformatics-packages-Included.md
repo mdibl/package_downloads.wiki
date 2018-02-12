@@ -1,3 +1,10 @@
+Each tool/library package is a sub-directory under the root directory of the package. Under each sub-directory
+you will find:
+
+1. The install script: Install
+2. The dependencies config file: dependencies.cfg
+3. The tool's main config file : tool_name_repos.cfg  
+
 The automation of the download/install of the following bioinformatics tools and Libraries are included with this package.
 
 1. [[bamtools |Bamtools]]  
