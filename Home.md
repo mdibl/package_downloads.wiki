@@ -8,6 +8,14 @@ download and install it.
 
 ## What It Does
 
+For each package installed,the automation creates a root directory 
+that is the tool name in the path set in the main Configuration (EXTERNAL_SOFTWARE_BASE).
+
+Under the tool root directory, you will find:
+1. A file (current_release_NUMBER) that stores the latest version of this tool
+2. A directory for each version of this tool installed
+3. A symbolic with this tool name that points to the latest version
+
 ## Repos Organization 
 Each tool is a sub-directory that contains:
 1. the tool configuration file
