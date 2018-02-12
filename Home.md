@@ -3,7 +3,7 @@
 A repository to store scripts and configuration files used to create pipelines 
 to download external bioinformatics packages.
 
-## Repos Organization 
+### Repos Organization 
 Each tool is a sub-directory that contains:
 1. the tool configuration file
 2. the tool dependencies file
