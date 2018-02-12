@@ -1,5 +1,4 @@
-Each tool/library package is a sub-directory under the root directory of the package. Under each sub-directory
-you will find:
+Each tool/library package is a sub-directory with the following structure:
 
 1. The install script: Install
 2. The dependencies config file: dependencies.cfg
