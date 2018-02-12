@@ -1,6 +1,6 @@
 ## Biocore Package Downloads Repos
 
-A repository to create an automation to download external bioinformatics packages.
+A repository that creates automations to download external bioinformatics packages.
 
 ### Repos Organization 
 Each tool is a sub-directory that contains:
