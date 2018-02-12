@@ -6,9 +6,11 @@ Dependency
 
 From their site, BamTools has been migrated to a CMake-based build system. BamTools requires CMake (version >= 2.6.4). If you are missing CMake or have an older version, check your OS package manager (for Linux users) or download it here: http://www.cmake.org/cmake/resources/software.html .
 
- Note: To check is cmake is installed, run the following command: cmake --version
+```
+ Note: To check is cmake is installed, run the following 
+      command: cmake --version
+```
 Build BamTools
-
   * cd to the install root directory (path2/bamtools
   * mkdir build
   * cd build
