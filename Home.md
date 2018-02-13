@@ -2,8 +2,8 @@
 
 A repository to create automations that download and Install external bioinformatics packages.
 For each installed package, this tool can be setup to run an automation that checks if a new version
-of the tool is release. As soon as it detect a new release of the tool, the automation will
-download and install it.
+of the tool is release. As soon as it detects a new release of the tool, the automation will
+download and install it locally.
 
 
 ## What It Does
