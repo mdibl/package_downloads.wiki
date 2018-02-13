@@ -18,9 +18,9 @@ Under the tool root directory, you will find:
 
 ## Repos Organization 
 Each tool is a sub-directory that contains:
-1. the tool configuration file
-2. the tool dependencies file
-3. the tool install script
+1. a configuration file
+2. a dependencies file
+3. an install script
 
 In addition to tool directories, the following are found under the package's root.
 * Configuration.default
