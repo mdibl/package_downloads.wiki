@@ -25,11 +25,12 @@ Each tool is a sub-directory that contains:
 In addition to tool directories, the following are found under the package's root.
 * Configuration.default
 * setup.sh
-* cloneGitRepos.sh
-* download_package
-* getCurrentReleaseNumber.sh
-* runDownloadGitRepos.sh
-* runDownloadPackage.sh
+* getToolVersion.sh
+* check_package_install.sh
+* gitExportRepos.sh
+* download_package.sh
+* install_package.sh
+* runPackageInstall.sh
 
 ### Getting Started
 * [[Installing this package|Installing-This-Package]]
