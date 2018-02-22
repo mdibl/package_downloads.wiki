@@ -23,14 +23,14 @@ Each tool is a sub-directory that contains:
 3. an install script
 
 In addition to tool directories, the following are found under the package's root.
-* Configuration.default
+* [[Configuration.default | Main-Configuration ]]
 * [[setup.sh | Setup-Script]]
-* getToolVersion.sh
-* check_package_install.sh
-* gitExportRepos.sh
-* download_package.sh
-* install_package.sh
-* runPackageInstall.sh
+* [[getToolVersion.sh | Get-Tool-Version-Script]]
+* [[gitExportRepos.sh | Export-Git-Repos-Script ]]
+* [[download_package.sh | Download-Package-Script ]]
+* [[install_package.sh | Install-Package-Main-Script ]]
+* [[check_package_install.sh | Check-Install-Script]]
+* [[runPackageInstall.sh | Run-Package-Install]]
 
 ### Getting Started
 * [[Installing this package|Installing-This-Package]]
