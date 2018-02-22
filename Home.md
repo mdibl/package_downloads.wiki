@@ -24,7 +24,7 @@ Each tool is a sub-directory that contains:
 
 In addition to tool directories, the following are found under the package's root.
 * Configuration.default
-* setup.sh
+* [[setup.sh | Setup-Script]]
 * getToolVersion.sh
 * check_package_install.sh
 * gitExportRepos.sh
