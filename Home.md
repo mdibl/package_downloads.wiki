@@ -17,10 +17,14 @@ Under each installed tool root directory, you will find:
 3. A symbolic with this tool name that points to the latest version installed 
 
 ## Repos Organization 
+### Tools 
+
 Each tool is a sub-directory that contains:
 1. a configuration file
 2. a dependencies file
 3. an install script
+
+### Main Scripts and Config 
 
 In addition to tool directories, the following are found under the package's root.
 * [[Configuration.default | Main-Configuration ]]
