@@ -3,4 +3,11 @@
 Very simple:
 
 1) Clone (or export) this repos
-2) Cd to the repos directory and run the setup.sh script
+2) Cd to the repos directory and run the setup.sh script 
+3) Update the "Configuration" file
+   - Set SOFTWARE_BASE   --- Where to create global bin/,lib, include/
+   - Set EXTERNAL_SOFTWARE_BASE -- Where to install Packages
+   - Set PACKAGE_DOWNLOADS_BASE -- Absolute Path to this package
+   - Set LOGS_BASE    -- Absolute path to where logs will be created
+
+And voila!
