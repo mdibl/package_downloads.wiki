@@ -11,3 +11,13 @@ Very simple:
    - Set LOGS_BASE    -- Absolute path to where logs will be created
 
 And voila!
+
+## How To Start Tool Installs
+
+Very simple:
+
+1) Make sure you've ran the setup script and update the "Configuration" with the correct path
+2) Run getToolVersion.sh
+3) Run runGetPackage.sh
+
+And Voila!
