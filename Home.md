@@ -24,9 +24,9 @@ Each tool is a sub-directory that contains:
 2. a dependencies file
 3. an install script (only for some tools)
 
-The name of each tool is all in lowercase and matches the name of the root directory that will
-be created for the all the installs of the tool. Different versions of each tools are installed under the same
-root directory with the tool's name
+The name of each tool is all in lowercase and matches the name of the install root directory of the tool.
+Different versions of each tools are installed under the same root directory and the name of
+the root directory is the same as the tool's name.
 
 ### Main Scripts and Config 
 
