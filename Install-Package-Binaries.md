@@ -5,9 +5,10 @@ What it does:
 
 - source the main config file to set global path
 - source the dependencies config file 
+- make sure files are installed where expected - get rid of temp dir
 - Where applicable:
 ```
-  a. executables to /opt/software/bin
-  b. includes to /opt/software/include
-  c. libs to /opt/software/lib[64]
+  a. Copy executables to /opt/software/bin
+  b. Copy includes to /opt/software/include
+  c. Copy libs to /opt/software/lib[64]
 ```
