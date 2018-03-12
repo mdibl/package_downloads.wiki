@@ -17,7 +17,7 @@ And voila!
 Very simple:
 
 1) Make sure you've ran the setup script and update the "Configuration" with the correct path
-2) Run getToolVersion.sh
-3) Run runGetPackage.sh
+2) Run ./getToolVersion.sh tool_name - to fetch the current version of the tool
+3) Run ./runGetPackage.sh tool_name  - to install the current version of the tool
 
 And Voila!
