@@ -6,6 +6,8 @@ What it does:
 - source the main config file to set global path
 - source the dependencies config file 
 - Where applicable:
+```
   a. executables to /opt/software/bin
   b. includes to /opt/software/include
   c. libs to /opt/software/lib[64]
+```
