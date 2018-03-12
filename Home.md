@@ -17,6 +17,13 @@ Under each installed tool root directory, you will find:
 2. A directory for each version of this tool installed
 3. A symbolic with this tool name that points to the latest version installed 
 
+## Dependencies 
+1. git (tested with version 1.8.3.1)
+2. sh
+3. wget (tested with GNU Wget 1.14 built on linux-gnu)
+4) make
+5) cmake
+
 ## Repos Organization 
 ### Tools 
 
@@ -48,8 +55,3 @@ In addition to tool directories, the following are found under the package's roo
 * [[Tools We Install From Source | Tools-We-Install-From-Source]]
 * [[Bioinformatics packages Included | Bioinformatics-packages-Included]]
 * [[Creating A Package's Download/Install Automation  | Creating-Package-Install-Automation]]
-
-### Dependencies 
-1. git (tested with version 1.8.3.1)
-2. sh
-3. wget (tested with GNU Wget 1.14 built on linux-gnu)
