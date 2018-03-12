@@ -42,7 +42,7 @@ In addition to tool directories, the following are found under the package's roo
 * [[runPackageInstall.sh | Run-Package-Install]]
 
 ### Getting Started
-* [[Installing this package|Installing-This-Package]]
+* [[Installing this package And Running Tool Install| Installing-This-Package-And-Running-Tool-Install]]
 * [[Tools We Install From Binaries | Tools-We-Install-From-Binaries]]
 * [[Tools We Install From Source | Tools-We-Install-From-Source]]
 * [[Bioinformatics packages Included | Bioinformatics-packages-Included]]
