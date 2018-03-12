@@ -43,6 +43,8 @@ In addition to tool directories, the following are found under the package's roo
 
 ### Getting Started
 * [[Installing this package|Installing-This-Package]]
+* [[Tools We Install From Binaries | Tools-We-Install-From-Binaries]]
+* [[Tools We Install From Source | Tools-We-Install-From-Source]]
 * [[Bioinformatics packages Included | Bioinformatics-packages-Included]]
 * [[Creating A Package's Download/Install Automation  | Creating-Package-Install-Automation]]
 
