@@ -27,6 +27,7 @@ Under each installed tool root directory, you will find:
 7. locate
 8. pip
 9. virtualenv
+10. unzip
 
 ## Repos Organization 
 ### Tools 
