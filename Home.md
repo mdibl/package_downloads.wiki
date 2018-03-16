@@ -21,12 +21,12 @@ Under each installed tool root directory, you will find:
 1. git (tested with version 1.8.3.1)
 2. sh
 3. wget (tested with GNU Wget 1.14 built on linux-gnu)
-4) make
-5) cmake
-6) tar
-7) locate
-8) pip
-9) virtualenv
+4. make
+5. cmake
+6. tar
+7. locate
+8. pip
+9. virtualenv
 
 ## Repos Organization 
 ### Tools 
