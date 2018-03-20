@@ -12,7 +12,7 @@ Very simple:
    b. run ./setup.sh 
    
 ```
-3) Update the "Configuration" file
+3) Update the "Configuration" file (package_downloads/Configuration ) 
    - Set SOFTWARE_BASE   --- Where to create global bin/,lib, include/
    - Set EXTERNAL_SOFTWARE_BASE -- Where to install Packages
    - Set PACKAGE_DOWNLOADS_BASE -- Absolute Path to this package
