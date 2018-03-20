@@ -55,7 +55,8 @@ In addition to tool directories, the following are found under the package's roo
 * [[install_package.sh | Install-Package-Main-Script ]]
 * [[install_binaries.sh | Binaries-Installs-Script ]]
 * [[check_package_install.sh | Check-Install-Script]]
-* [[runPackageInstall.sh | Run-Package-Install]]
+* [[runPackageInstall.sh | Package-Install-Main-Script]]
+* [[setToolVersion.sh | Set-Tool-Version-Script]]
 
 ### Getting Started
 * [[Installing this package And Running Tool Install| Installing-This-Package-And-Running-Tool-Install]]
