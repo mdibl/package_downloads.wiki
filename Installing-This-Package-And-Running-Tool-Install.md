@@ -7,6 +7,11 @@ Very simple:
    cmd: git clone https://github.com/mdibl/package_downloads.git 
 ```
 2) Cd to the repos directory and run the setup.sh script 
+```
+   a. cd package_downloads
+   b. run ./setup.sh 
+   
+```
 3) Update the "Configuration" file
    - Set SOFTWARE_BASE   --- Where to create global bin/,lib, include/
    - Set EXTERNAL_SOFTWARE_BASE -- Where to install Packages
