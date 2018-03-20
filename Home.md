@@ -18,7 +18,7 @@ Under each installed tool root directory, you will find:
 3. A symbolic with this tool name that points to the latest version installed 
 
 ## Usage
-After installing this package (see Installation), cd to the 
+see: [[Installing this package And Running Tool Install| Installing-This-Package-And-Running-Tool-Install]]
 
 ## Dependencies 
 1. git (tested with version 1.8.3.1)
