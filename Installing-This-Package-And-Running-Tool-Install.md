@@ -13,7 +13,8 @@ Very simple:
 And voila!
 
 ## How To Start Tool Installs
-Make sure you've ran the setup script and updated the "Configuration" with the correct path
+Make sure you've ran the setup script and updated the "Configuration" with the correct path.
+Then repos directory and:
 
 1) Update the  EXTERNAL_SOFTWARE_BASE/tool_name/current_release_NUMBER file 
  ```
