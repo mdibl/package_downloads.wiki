@@ -12,3 +12,18 @@ What it does:
   b. Copy includes to /opt/software/include
   c. Copy libs to /opt/software/lib[64]
 ```
+
+## Packages
+
+1. [[blat | Blat ]]
+2. [[cufflinks | Cufflinks]]
+3. [[eigen | Eigen Libraries]]
+4. [[fastqc | Fastqc]]
+5. [[jenkins | Jenkins]]
+6. [[kallisto | Kallisto]]
+7. [[salmon | Salmon]]
+8. [[samtools | Sammtools]]
+9. [[stringtie | Stringtie]]
+10. [[tophat | Tophat]]
+11. [[trimgalore |Trimgalore]]
+12. [[timmomatic | Trimmomatic ]]
