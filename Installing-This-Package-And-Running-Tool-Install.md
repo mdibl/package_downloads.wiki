@@ -22,7 +22,8 @@ Very simple:
 
   **Note:** 
  ```
-  the version of the tool to install is stored in EXTERNAL_SOFTWARE_BASE/tool_name/current_release_NUMBER file
+  The version of the tool to install is stored 
+  in EXTERNAL_SOFTWARE_BASE/tool_name/current_release_NUMBER file
 ```
 
 3) Run ./runGetPackage.sh tool_name  - to install the version of the tool set in the current_release file
