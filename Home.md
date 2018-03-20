@@ -17,6 +17,9 @@ Under each installed tool root directory, you will find:
 2. A directory for each version of this tool installed
 3. A symbolic with this tool name that points to the latest version installed 
 
+## Usage
+After installing this package (see Installation), cd to the 
+
 ## Dependencies 
 1. git (tested with version 1.8.3.1)
 2. sh
