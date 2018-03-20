@@ -27,9 +27,9 @@ Then repos directory and:
 1) Update the  EXTERNAL_SOFTWARE_BASE/tool_name/current_release_NUMBER file 
  ```
   Either by: 
-      Running  ./getToolVersion.sh <tool_name> - to fetch the current version of the tool
+      Running  ./getToolVersion.sh <tool_name> - to fetch the current version
       or 
-      Running  ./setToolVersion.sh <tool_name> <version> -- to specify the version to install
+      Running  ./setToolVersion.sh <tool_name> <version> - to specify the version
  ```
 2) Run ./runGetPackage.sh tool_name  - to install the version of the tool set in the current_release file
 
