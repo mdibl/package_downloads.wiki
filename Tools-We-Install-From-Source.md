@@ -1,0 +1,16 @@
+# Packages
+
+1. [[bamtools |Bamtools]]  
+2. [[bedtools | Bedtools]]
+3. [[bwa |Bwa]]
+5. [[bowtie | Bowtie]]
+6. [[bowtie2 | Bowtie2]]
+7. [[cutadapt | Cutadapt]]
+8. [[fastx_toolkit| Fastx Toolkit]] 
+9. [[hisat2 | Hisat2]]
+10. [[htslib | HtsLib ]]
+11. [[jsoncpp  | Jsoncpp ]]
+12. [[ R  | R-package ]]   
+13. [[samtools | Sammtools]]
+14. [[star | Star ]]
+15. [[toil | Toil]]
