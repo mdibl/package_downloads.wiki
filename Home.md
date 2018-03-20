@@ -53,7 +53,7 @@ In addition to tool directories, the following are found under the package's roo
 * [[gitExportRepos.sh | Export-Git-Repos-Script ]]
 * [[download_package.sh | Download-Package-Script ]]
 * [[install_package.sh | Install-Package-Main-Script ]]
-* [[install_binaries.sh | Package-Binaries-Installs ]]
+* [[install_binaries.sh | Binaries-Installs-Script ]]
 * [[check_package_install.sh | Check-Install-Script]]
 * [[runPackageInstall.sh | Run-Package-Install]]
 
