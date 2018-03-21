@@ -39,7 +39,7 @@ Then cd to the repos directory and:
 Running either one of the scripts will update 
 the EXTERNAL_SOFTWARE_BASE/tool_name/current_release_NUMBER file.
 
-This flag file current_release_NUMBER is used by runGetPackage.sh 
+The file current_release_NUMBER is used by runGetPackage.sh 
 to install the specified version of the tool .
 
  ```
