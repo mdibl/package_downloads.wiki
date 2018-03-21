@@ -51,6 +51,10 @@ to install the specified version of the tool .
 Example:
   ./runGetPackage.sh bamtools
 
+This will install bamtools-v2.5.1 under EXTERNAL_SOFTWARE_BASE/bamtools
+then copies bin, includes, and lib files under SOFTWARE_BASE/bin,
+SOFTWARE_BASE/includes, SOFTWARE_BASE/lib64, SOFTWARE_BASE/lib as needed.
+
 ```
 
 And Voila!
