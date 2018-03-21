@@ -36,9 +36,9 @@ see: [[Installing this package And Running Tool Install| Installing-This-Package
 ### Tools 
 
 Each tool is a sub-directory that contains:
-1. a configuration file
-2. a dependencies file
-3. an install script (only for some tools)
+1. [[a configuration file | Tool-Specific-Config]]
+2. [[a dependencies file | Tool-Specific-Dependencies]]
+3. [[an install script (only for some tools) | Tool-Specific-Install-Script]]
 
 The name of each tool is all in lowercase and matches the name of the install root directory of the tool.
 Different versions of each tools are installed under the same root directory and the name of
