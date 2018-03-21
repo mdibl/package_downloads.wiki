@@ -37,7 +37,7 @@ If we export the repos from GitHub, then set
 - GIT_REPOS
 - EXPORT_GIT=true
 
-If we do a file download from remote site, then set  
+If we download from remote site, then set  
 - REMOTE_FILES  
 - EXPORT_GIT=false 
 - TEMP_DOWNLOAD_DIR
