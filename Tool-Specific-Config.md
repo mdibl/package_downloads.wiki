@@ -13,15 +13,22 @@ variables specific to the tool.
 
 - GIT_ORG=pezmaster31
 - GIT_REPOS=${SHORT_NAME}
+- REPOS_TAG_PATTERN="^v[0-9]+\.[0-9]+\.[0-9]+$"
 
 ## File Downloads Info
 
-- REMOTE_SITE=${GIT_CLONE_URL_BASE}/${GIT_ORG}
 - REMOTE_DIR=${GIT_REPOS}
-- REPOS_TAG_PATTERN="^v[0-9]+\.[0-9]+\.[0-9]+$"
-- REMOTE_VERSION_FILE=${REMOTE_SITE}/${GIT_REPOS}.git
+- REMOTE_SITE=${GIT_CLONE_URL_BASE}/${REMOTE_DIR}
 - REMOTE_URL=${REMOTE_SITE}${REMOTE_DIR}
 - REMOTE_FILES="R-latest.tar.gz"
+```
+ REMOTE_SITE and REMOTE_URL are the path to files remotely.
+ REMOTE_URL is used to download REMOTE_FILES, and
+ REMOTE_VERSION_FILE for packages we install from binaries,
+or to clone/export git repos for packages we install from source.
+
+```
+- REMOTE_VERSION_FILE=${REMOTE_SITE}/${GIT_REPOS}.git
 - VERSION_PREFIX='Release:'
 - VERSION_SUFFIX=''
 - EXP_PREFIX="head "
