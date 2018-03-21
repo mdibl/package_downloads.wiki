@@ -1,5 +1,25 @@
 Each tool has a package config file that sets environment 
-variables specific to the tool.
+variables specific to the tool. Only few are required for each tool.
+
+# Required
+- SHORT_NAME
+- NAME
+- REMOTE_URL
+- REPOS_TAG_PATTERN
+- REMOTE_VERSION_FILE
+
+## Required For Tools We Install From Binaries
+- REMOTE_FILES
+
+### And We Get The version info from a file
+
+- VERSION_PREFIX
+- VERSION_SUFFIX
+- EXP_PREFIX
+
+### And We Get The version info from GitHub
+- GIT_ORG
+- GIT_REPOS
 
 ## Tool's Information variables 
 
