@@ -59,8 +59,7 @@ In addition to tool directories, the following are found under the package's roo
 * [[setToolVersion.sh | Package-Tool-Version-Setter]]
 
 ## Getting Started
-* [[Installing this package And Running Tool Install| Installing-This-Package-And-Running-Tool-Install]]
-* [[Tools We Install From Binaries | Tools-We-Install-From-Binaries]]
-* [[Tools We Install From Source | Tools-We-Install-From-Source]]
+* [[How To Install This Package| Package-How-To-Install-This-Repos]]
+* [[How To Install A Tool | Tool-How-To-Run-The-Automation]]
 * [[Bioinformatics packages Included | Bioinformatics-packages-Included]]
 * [[Creating A Package's Download/Install Automation  | Creating-Package-Install-Automation]]
