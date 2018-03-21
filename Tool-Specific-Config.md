@@ -38,6 +38,6 @@ variables specific to the tool.
 - TEMP_DOWNLOAD_DIR=${RELEASE_DIR}
 
 ## Wget Options
-remote_user=anonymous
-remote_password=biocore@mdibl.org
-WGET_OPTIONS=" --user=$remote_user --password=$remote_password --no-parent -S -t 10 -nd -m"
+- remote_user=anonymous
+- remote_password=biocore@mdibl.org
+- WGET_OPTIONS=" --user=$remote_user --password=$remote_password --no-parent -S -t 10 -nd -m"
