@@ -17,14 +17,14 @@ For example:
 
 * **EXTERNAL_SOFTWARE_BASE**
 ```
-This is the base directory of all the third-party tools install - A sub-directory for each installed 
-tool will be found here. 
+This is the base directory of all the third-party tools install - 
+A sub-directory for each installed tool will be found here. 
 Example:
 EXTERNAL_SOFTWARE_BASE=/opt/software/external
 
 Then we will have -
-- **/opt/software/external/blat** based directory for all blat versions installed
-- **/opt/software/external/hisat2** based directory for all hisat2 versions installed
+- /opt/software/external/blat -- based directory for all blat versions installed
+- /opt/software/external/hisat2 -- based directory for all hisat2 versions installed
 ....
 
 ```
