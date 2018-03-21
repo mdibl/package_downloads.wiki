@@ -9,24 +9,44 @@ variables specific to the tool. Only few are required for each tool.
 - REMOTE_VERSION_FILE
 - RELEASE_DIR
 
-| Tools We Install From Binaries |Tools We Install From Source|
-| --- | --- |
-| 
-- REMOTE_FILES
-- EXPORT_GIT=false
+## And 
+### For Tools We Install From Binaries 
+```
+Set 
+- REMOTE_FILES  
+- EXPORT_GIT=false 
 - TEMP_DOWNLOAD_DIR
 
-### And We Get The version info from a file
+If We Get The version info from a file, also set 
 - VERSION_PREFIX
 - VERSION_SUFFIX
 - EXP_PREFIX
 
-### And We Get The version info from GitHub
+If We Get The version info from GitHub, also set 
 - GIT_ORG
 - GIT_REPOS
 - CLONE_GIT=true
+```
+### For Tools We Install From Source
+```
+If we export the repos from GitHub, then set
+- EXPORT_GIT=true
 
-| |
+If we do a file download, then set  
+- REMOTE_FILES  
+- EXPORT_GIT=false 
+- TEMP_DOWNLOAD_DIR
+
+If We Get The version info from a file, also set 
+- VERSION_PREFIX
+- VERSION_SUFFIX
+- EXP_PREFIX
+
+If We Get The version info from GitHub, also set 
+- GIT_ORG
+- GIT_REPOS
+- CLONE_GIT=true
+```
 
 ## Tool's Information variables 
 
