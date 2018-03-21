@@ -2,6 +2,9 @@ Each tool has a package config file that sets environment
 variables specific to the tool. Only few are required for each tool.
 
 File name format: tool_package.cfg
+```
+ Example: bamtools_package.cfg 
+```
 
 # Required
 - **SHORT_NAME** : ``` The name of the tool - all in lowercase - This is used to create
