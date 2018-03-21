@@ -60,6 +60,6 @@ In addition to tool directories, the following are found under the package's roo
 
 ## Getting Started
 * [[How To Install This Package| Package-How-To-Install-This-Repos]]
-* [[How To Install A Tool | Tool-How-To-Run-The-Automation]]
+* [[How To Run Tools Install | Tool-How-To-Run-Tools-Install]]
 * [[Bioinformatics packages Included | Bioinformatics-packages-Included]]
 * [[Creating A Package's Download/Install Automation  | Creating-Package-Install-Automation]]
