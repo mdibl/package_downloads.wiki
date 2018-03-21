@@ -25,7 +25,8 @@ then set SOFTWARE_BASE=/usr/local
 
 ```
 This is the base directory of all the third-party tools install - 
-A sub-directory for each installed tool will be found here. 
+A directory for each installed tool will be found here. 
+
 Example:
 EXTERNAL_SOFTWARE_BASE=/opt/software/external
 
@@ -45,10 +46,11 @@ Example: LOGS_BASE=/data/logs
 then logs will be under /data/logs/package_downloads
 ```
 * **PACKAGE_DOWNLOADS_BASE**
-```
-PACKAGE_DOWNLOADS_BASE=/home/bioadmin/package_downloads
-```
 
-#
-# ***** CHANGE - Ends *****
-# 
+```
+The full path to where package_downloads is installed.
+
+Example:
+PACKAGE_DOWNLOADS_BASE=/home/bioadmin/package_downloads
+
+```
