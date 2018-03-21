@@ -20,7 +20,7 @@ Very simple:
 
 And voila!
 
-## How To Start Tool Installs
+## How To Start Tool Installs Automation 
 Make sure you've ran the setup script and updated the "Configuration" with the correct path.
 Then cd to the repos directory and:
 
