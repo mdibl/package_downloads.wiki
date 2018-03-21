@@ -22,6 +22,7 @@ then set SOFTWARE_BASE=/usr/local
 ```
 
 * **EXTERNAL_SOFTWARE_BASE**
+
 ```
 This is the base directory of all the third-party tools install - 
 A sub-directory for each installed tool will be found here. 
@@ -36,8 +37,12 @@ Then we will have -
 ```
 
 * **LOGS_BASE**
+
 ```
-LOGS_BASE=/data/logs
+All the logs generated from the installs will be stored under LOGS_BASE
+
+Example: LOGS_BASE=/data/logs
+then logs will be under /data/logs/package_downloads
 ```
 * **PACKAGE_DOWNLOADS_BASE**
 ```
