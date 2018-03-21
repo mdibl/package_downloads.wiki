@@ -7,12 +7,14 @@ variables specific to the tool. Only few are required for each tool.
 - REMOTE_URL
 - REPOS_TAG_PATTERN
 - REMOTE_VERSION_FILE
+- RELEASE_DIR
 
 ## Required For Tools We Install From Binaries
 - REMOTE_FILES
+- EXPORT_GIT=false
+- TEMP_DOWNLOAD_DIR
 
 ### And We Get The version info from a file
-
 - VERSION_PREFIX
 - VERSION_SUFFIX
 - EXP_PREFIX
@@ -20,6 +22,7 @@ variables specific to the tool. Only few are required for each tool.
 ### And We Get The version info from GitHub
 - GIT_ORG
 - GIT_REPOS
+- CLONE_GIT=true
 
 ## Tool's Information variables 
 
