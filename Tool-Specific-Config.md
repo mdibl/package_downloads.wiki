@@ -2,13 +2,13 @@ Each tool has a package config file that sets environment
 variables specific to the tool. Only few are required for each tool.
 
 # Required
-- SHORT_NAME : ``` The name of the tool - all in lowercase - This is used to create
+- **SHORT_NAME** : ``` The name of the tool - all in lowercase - This is used to create
                the tool base directories 
                ```
-- REMOTE_URL: ```Url path to files on remote server ```
-- REPOS_TAG_PATTERN: ```Used by getToolVersion.sh script to detect the release version format ```
-- REMOTE_VERSION_FILE:```Used by getToolVersion.sh script to fetch the tool's current version```
-- RELEASE_DIR: ```The Pattern/Format of the local directory for each release ```
+- **REMOTE_URL**: ```Url path to files on remote server ```
+- **REPOS_TAG_PATTERN**: ```Used by getToolVersion.sh script to detect the release version format ```
+- **REMOTE_VERSION_FILE**:```Used by getToolVersion.sh script to fetch the tool's current version```
+- **RELEASE_DIR**: ```The Pattern/Format of the local directory for each release ```
 
 ## And 
 ### For Tools We Install From Binaries 
