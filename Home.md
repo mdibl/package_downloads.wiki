@@ -17,10 +17,11 @@ Under each installed tool root directory, you will find:
 2. A directory for each version of this tool installed
 3. A symbolic with this tool name that points to the latest version installed 
 
-## Usage
-see: 
-- [[How To Install This Repos| How-To-Install-This-Repos]]
-- [[How To Run Tools Install| How-To-Run-Tools-Install]]
+## Getting Started
+* [[How To Install This Repos| How-To-Install-This-Repos]]
+* [[How To Run Tools Install | How-To-Run-Tools-Install]]
+* [[Bioinformatics packages Included | Bioinformatics-packages-Included]]
+* [[Creating A Package's Download/Install Automation  | Creating-Package-Install-Automation]]
 
 ## Dependencies 
 1. git (tested with version 1.8.3.1)
@@ -59,9 +60,3 @@ In addition to tool directories, the following are found under the package's roo
 * [[check_package_install.sh | Package-Install-Checker]]
 * [[runPackageInstall.sh | Package-Manager]]
 * [[setToolVersion.sh | Package-Tool-Version-Setter]]
-
-## Getting Started
-* [[How To Install This Repos| How-To-Install-This-Repos]]
-* [[How To Run Tools Install | How-To-Run-Tools-Install]]
-* [[Bioinformatics packages Included | Bioinformatics-packages-Included]]
-* [[Creating A Package's Download/Install Automation  | Creating-Package-Install-Automation]]
