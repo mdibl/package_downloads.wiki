@@ -47,7 +47,7 @@ the root directory is the same as the tool's name.
 ### Main Scripts and Config 
 
 In addition to tool directories, the following are found under the package's root.
-* [[Configuration.default | Main-Configuration ]]
+* [[Configuration.default | Package-Main-Configuration ]]
 * [[setup.sh | Setup-Script]]
 * [[getToolVersion.sh | Get-Tool-Version-Script]]
 * [[gitExportRepos.sh | Export-Git-Repos-Script ]]
