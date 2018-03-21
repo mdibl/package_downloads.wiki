@@ -23,6 +23,7 @@ If We Get The version info from a file, also set
 - VERSION_SUFFIX
 - EXP_PREFIX
 
+OR
 If We Get The version info from GitHub, also set 
 - GIT_ORG
 - GIT_REPOS
