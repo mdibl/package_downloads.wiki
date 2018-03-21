@@ -1,6 +1,7 @@
 This file contains global configs and should be modified after 
-running the setup.sh script.You should have full permissions 
-to create/delete on those base directories. 
+running the setup.sh script and before running any other script.
+
+Make sure you have full permissions to create/delete on those base directories. 
 
 ## Package Environment Variables 
 You only need to modify the following four global variables :
