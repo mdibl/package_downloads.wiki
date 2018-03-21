@@ -45,7 +45,11 @@ to install the specified version of the tool .
  ```
 2) Install The Tool of interest 
 ```
- Run ./runGetPackage.sh tool_name  - to install the version of the tool set in the current_release file
+ Run ./runGetPackage.sh tool_name  - to install the version 
+    of the tool set in the current_release file
+
+Example:
+  ./runGetPackage.sh bamtools
 
 ```
 
