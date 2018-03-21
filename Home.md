@@ -48,15 +48,15 @@ the root directory is the same as the tool's name.
 
 In addition to tool directories, the following are found under the package's root.
 * [[Configuration.default | Package-Main-Configuration ]]
-* [[setup.sh | Setup-Script]]
-* [[getToolVersion.sh | Get-Tool-Version-Script]]
-* [[gitExportRepos.sh | Export-Git-Repos-Script ]]
-* [[download_package.sh | Download-Package-Script ]]
-* [[install_package.sh | Install-Package-Main-Script ]]
-* [[install_binaries.sh | Binaries-Installs-Script ]]
-* [[check_package_install.sh | Check-Install-Script]]
-* [[runPackageInstall.sh | Package-Install-Main-Script]]
-* [[setToolVersion.sh | Set-Tool-Version-Script]]
+* [[setup.sh | Package-Setup-Script]]
+* [[getToolVersion.sh | Package-Tool-Version-Getter]]
+* [[gitExportRepos.sh | Package-Git-Repos-Exporter ]]
+* [[download_package.sh | Package-Downloader ]]
+* [[install_package.sh | Package-Installer ]]
+* [[install_binaries.sh | Package-Binaries-Installer ]]
+* [[check_package_install.sh | Package-Install-Checker]]
+* [[runPackageInstall.sh | Package-Manager]]
+* [[setToolVersion.sh | Package-Tool-Version-Setter]]
 
 ## Getting Started
 * [[Installing this package And Running Tool Install| Installing-This-Package-And-Running-Tool-Install]]
