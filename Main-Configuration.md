@@ -1,12 +1,14 @@
-This file contains global configs and should be modified after running the setup.sh script.
-You should have full permissions to create/delete on those base directories. 
+This file contains global configs and should be modified after 
+running the setup.sh script.You should have full permissions 
+to create/delete on those base directories. 
 
 ## Package Environment Variables 
-
+You only need to modify the following four global variables :
 * **SOFTWARE_BASE**
 ```
-The Path to global  bin, include, lib directories. This is where the bin, includes, and lib of each tool
-will be copied after the install. This base directory should be included in your environment PATH.
+The Path to global  bin, include, lib directories. This is where the bin, 
+includes, and lib of each tool will be copied after the install. 
+This base directory should be included in your environment PATH.
 
 For example:
  SOFTWARE_BASE=/opt/software 
