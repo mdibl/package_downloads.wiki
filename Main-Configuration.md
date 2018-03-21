@@ -4,15 +4,20 @@ running the setup.sh script and before running any other script.
 Make sure you have full permissions to create/delete on those base directories. 
 
 ## Package Base Directories
-You only need to modify the following four global variables :
+You only need to modify the following four base directories :
+
 * **SOFTWARE_BASE**
 ```
 The Path to global  bin, include, lib directories. This is where the bin, 
 includes, and lib of each tool will be copied after the install. 
-This base directory should be included in your environment PATH.
+This base directory is equivalent to /usr/local and should be 
+included in your environment PATH.
 
 For example:
  SOFTWARE_BASE=/opt/software 
+
+If you have full permission on /usr/local in your system, 
+then set SOFTWARE_BASE=/usr/local
 
 ```
 
