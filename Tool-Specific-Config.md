@@ -25,6 +25,11 @@ variables specific to the tool.
 - VERSION_PREFIX='Release:'
 - VERSION_SUFFIX=''
 - EXP_PREFIX="head "
+```
+VERSION_PREFIX, VERSION_SUFFIX,  EXP_PREFIX are used
+ to detect and parse the release expression in the REMOTE_VERSION_FILE
+ using regular expression match
+```
 - untar_flag=true
 - untar_prog="tar -xvzf"
 - untar_dir=""
