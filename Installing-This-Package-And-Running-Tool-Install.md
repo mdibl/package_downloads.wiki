@@ -24,13 +24,29 @@ And voila!
 Make sure you've ran the setup script and updated the "Configuration" with the correct path.
 Then cd to the repos directory and:
 
-1) Update the  EXTERNAL_SOFTWARE_BASE/tool_name/current_release_NUMBER file 
+1) Get or Set The version of the tool to download
  ```
   Either by: 
       Running  ./getToolVersion.sh <tool_name> - to fetch the current version
       or 
       Running  ./setToolVersion.sh <tool_name> <version> - to specify the version
+
+  Example:
+    To get the current version of bamtools, run: ./getToolVersion.sh bamtools
+    To specify that bamtools version v2.5.1 be installed,
+       run : ./setToolVersion.sh bamtools v2.5.1
+
+Running either one of the scripts will update 
+the EXTERNAL_SOFTWARE_BASE/tool_name/current_release_NUMBER file.
+
+This flag file current_release_NUMBER is used by runGetPackage.sh 
+to install the specified version of the tool .
+
  ```
-2) Run ./runGetPackage.sh tool_name  - to install the version of the tool set in the current_release file
+2) Install The Tool of interest 
+```
+ Run ./runGetPackage.sh tool_name  - to install the version of the tool set in the current_release file
+
+```
 
 And Voila!
