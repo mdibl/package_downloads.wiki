@@ -1,9 +1,9 @@
 Each tool's directory contains a dependencies file.
 The file is standardized to include variables used in pre and post install checks.
 
-File name format: tool_package.cfg
+File name format: tool_dependencies.cfg
 ```
- Example: bamtools_package.cfg 
+ Example: bedtools_dependencies.cfg
 ```
 ### Used to check pre-install dependencies requirement
 
