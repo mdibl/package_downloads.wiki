@@ -3,7 +3,7 @@ running the setup.sh script and before running any other script.
 
 Make sure you have full permissions to create/delete on those base directories. 
 
-## Package Environment Variables 
+## Package Base Directories
 You only need to modify the following four global variables :
 * **SOFTWARE_BASE**
 ```
