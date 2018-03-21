@@ -9,7 +9,9 @@ variables specific to the tool. Only few are required for each tool.
 - REMOTE_VERSION_FILE
 - RELEASE_DIR
 
-## Required For Tools We Install From Binaries
+| Tools We Install From Binaries |Tools We Install From Source|
+| --- | --- |
+| 
 - REMOTE_FILES
 - EXPORT_GIT=false
 - TEMP_DOWNLOAD_DIR
@@ -23,6 +25,8 @@ variables specific to the tool. Only few are required for each tool.
 - GIT_ORG
 - GIT_REPOS
 - CLONE_GIT=true
+
+| |
 
 ## Tool's Information variables 
 
