@@ -22,6 +22,7 @@ If We Get The version info from a file, also set
 - VERSION_PREFIX
 - VERSION_SUFFIX
 - EXP_PREFIX
+- CLONE_GIT=false
 
 OR
 If We Get The version info from GitHub, also set 
