@@ -35,7 +35,7 @@ If we export the repos from GitHub, then set
 - GIT_REPOS
 - EXPORT_GIT=true
 
-If we do a file download, then set  
+If we do a file download from remote site, then set  
 - REMOTE_FILES  
 - EXPORT_GIT=false 
 - TEMP_DOWNLOAD_DIR
@@ -44,6 +44,7 @@ If We Get The version info from a file, also set
 - VERSION_PREFIX
 - VERSION_SUFFIX
 - EXP_PREFIX
+- CLONE_GIT=false
 
 If We Get The version info from GitHub, also set 
 - CLONE_GIT=true
