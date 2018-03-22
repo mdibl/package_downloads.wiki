@@ -50,13 +50,24 @@ the root directory is the same as the tool's name.
 ### Main Scripts and Config 
 
 In addition to tool directories, the following are found under the package's root.
+
+#### Global config and setup
 * [[Configuration.default | Repos-Main-Configuration ]]
 * [[setup.sh | Repos-Setup-Script]]
-* [[getToolVersion.sh | Package-Tool-Version-Getter]]
+
+#### Used by runPackageInstall.sh to download/export packages
 * [[gitExportRepos.sh | Package-Git-Repos-Exporter ]]
 * [[download_package.sh | Package-Downloader ]]
+
+#### Used to get/set the version of the tool to install
+* [[getToolVersion.sh | Package-Tool-Version-Getter]]
+* [[setToolVersion.sh | Package-Tool-Version-Setter]]
+
+#### Package Manager
+* [[runPackageInstall.sh | Package-Manager]]
+
+#### Package Manager Helpers - 
 * [[install_package.sh | Package-Installer ]]
 * [[install_binaries.sh | Package-Binaries-Installer ]]
 * [[check_package_install.sh | Package-Install-Checker]]
-* [[runPackageInstall.sh | Package-Manager]]
-* [[setToolVersion.sh | Package-Tool-Version-Setter]]
+
