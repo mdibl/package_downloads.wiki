@@ -19,9 +19,7 @@ Example 2: ./trigger_tool_install.sh bamtools v2.5.1
 
 ```
 
-# 4) Trigger the install if the specified tool's version is not installed
-#
-### Running Individual script manually 
+### Running getToolVersion.sh/setToolVersion.sh and runGetPackage.sh scripts manually 
 1) Get or Set The version of the tool to download
  ```
   Either by: 
