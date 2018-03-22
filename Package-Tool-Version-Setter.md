@@ -13,7 +13,7 @@ Example: ./setToolVersion.sh bamtools v2.5.1
   1) Create the base directory for this tool if not exists under EXTERNAL_SOFTWARE_BASE
   2) sets the current release number to the specified value 
 
-NOTE: The format of the tool_version argument must follow 
+**NOTE:** The format of the tool_version argument must follow 
 the pattern specified in REPOS_TAG_PATTERN variable in the tool's specific config file.
 
 ```
