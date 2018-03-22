@@ -1,7 +1,7 @@
 A script that sets the tool's release version
 in the tool's current_release_number file to the value specified by the user.
 
-## Usage: ./setToolVersion.sh <tool_name> <version>
+## Usage: ./setToolVersion.sh <tool_name><version>
 1. cd to the repos root directory
 2. run ./setToolVersion.sh tool_name <version>
 
