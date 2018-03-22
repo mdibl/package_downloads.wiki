@@ -13,5 +13,4 @@ What it does:
   c. Copy libs to /opt/software/lib[64]
 ```
 
-See: [[Tools We Install From Binaries | Tools-We-Install-From-Binaries]]
-
+See: [[Tools We Install From Binaries | Bioinformatics-packages-Included]]
