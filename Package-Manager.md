@@ -1,4 +1,4 @@
-Wrapper script manages packages download and Installation.
+Wrapper script that manages packages download and Installation.
 It creates an additional log that could be use later on
 
 ## Usage: ./runGetPackage.sh tool_name
