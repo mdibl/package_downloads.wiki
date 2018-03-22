@@ -64,5 +64,6 @@ If you provide the tool_version argument, make sure the format follows the patte
 specified in REPOS_TAG_PATTERN variable in the tool's specific config file.
 
 ```
- For example in bedtools_package.cfg, the pattern Is  REPOS_TAG_PATTERN="^v[0-9]+\.[0-9]+\.[0-9]+$"
+ For example in bedtools_package.cfg, 
+the pattern Is  REPOS_TAG_PATTERN="^v[0-9]+\.[0-9]+\.[0-9]+$"
 ```
