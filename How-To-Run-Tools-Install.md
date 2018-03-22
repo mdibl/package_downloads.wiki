@@ -16,8 +16,10 @@ It triggers the install only if the specified tool version is not installed.
 **USAGE:** ./trigger_tool_install.sh tool_name [tool_version]
 ```
 Example 1: ./trigger_tool_install.sh bamtools
-Example 2: ./trigger_tool_install.sh bamtools v2.5.1
+The above command tells the trigger script to install the current version of Bamtools
 
+Example 2: ./trigger_tool_install.sh bamtools v2.5.1
+The above command tells the trigger script to install version v2.5.1
 ```
 
 ### Option 2. Running getToolVersion.sh/setToolVersion.sh and runGetPackage.sh scripts manually 
@@ -56,3 +58,11 @@ SOFTWARE_BASE/includes, SOFTWARE_BASE/lib64, SOFTWARE_BASE/lib as needed.
 
 ```
  Voila!
+
+**NOTE:**
+If you provide the tool_version argument, make sure the format follows the pattern 
+specified in REPOS_TAG_PATTERN variable in the tool's specific config file.
+
+```
+ For example in bedtools_package.cfg, the pattern Is  REPOS_TAG_PATTERN="^v[0-9]+\.[0-9]+\.[0-9]+$"
+```
