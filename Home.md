@@ -21,7 +21,7 @@ Under each installed tool root directory, you will find:
 * [[How To Install This Repos| How-To-Install-This-Repos]]
 * [[How To Run Tools Install | How-To-Run-Tools-Install]]
 * [[Bioinformatics packages Included | Bioinformatics-packages-Included]]
-* [[Creating A Package's Download/Install Automation  | Creating-Package-Install-Automation]]
+
 
 ## Dependencies 
 1. git (tested with version 1.8.3.1)
