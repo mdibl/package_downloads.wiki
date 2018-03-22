@@ -7,7 +7,7 @@ In this tutorial we assume we are running all the scripts from the repos root.
 
 You have the following two options to start the tools install automation
 
-### 1.  Running the Trigger Tool Install Script
+### Option 1.  Running the Trigger Tool Install Script
 Wrapper script to call getToolVersion.sh/setToolVersion.sh and runGetPackage.sh scripts
 To download and install the current version of the tool.
 If a second argument is specified, then it's used as the version to install.
@@ -20,7 +20,7 @@ Example 2: ./trigger_tool_install.sh bamtools v2.5.1
 
 ```
 
-### 2. Running getToolVersion.sh/setToolVersion.sh and runGetPackage.sh scripts manually 
+### Option 2. Running getToolVersion.sh/setToolVersion.sh and runGetPackage.sh scripts manually 
 1) Get or Set The version of the tool to download
  ```
   Either by: 
