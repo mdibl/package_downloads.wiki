@@ -1,7 +1,27 @@
-## How To Start Tool Installs Automation 
+## Running Tool Installs From A Command Line
 Make sure you've ran the setup script and updated the "Configuration" with the correct path.
-Then cd to the repos directory and:
 
+Scripts can be ran either by proving the full path to the script, or
+from the repos's root directory.
+
+In this tutorial we assume we are running all the scripts from the repos root.
+
+### Running the Trigger Tool Install Script
+Wrapper script to call getToolVersion.sh/setToolVersion.sh and runGetPackage.sh scripts
+To download and install the current version of the tool.
+If a second argument is specified, then it's used as the version to install.
+It triggers the install only if the specified tool version is not installed.
+
+**USAGE:** ./trigger_tool_install.sh tool_name [tool_version]
+```
+Example 1: ./trigger_tool_install.sh bamtools
+Example 2: ./trigger_tool_install.sh bamtools v2.5.1
+
+```
+
+# 4) Trigger the install if the specified tool's version is not installed
+#
+### Running Individual script manually 
 1) Get or Set The version of the tool to download
  ```
   Either by: 
