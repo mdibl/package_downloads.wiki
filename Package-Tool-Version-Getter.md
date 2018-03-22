@@ -1,4 +1,5 @@
 A script that downloads and stores locally a file containing the tool's current release info.
+The script runs before the package manager script to update the local flag.
 
 ## Usage: ./getToolVersion.sh tool_name
 
@@ -14,4 +15,3 @@ A script that downloads and stores locally a file containing the tool's current 
     b. For git repos releases - clones the repos - extract the latest release number
 ```
   2) Sets the local current release number flag
-
