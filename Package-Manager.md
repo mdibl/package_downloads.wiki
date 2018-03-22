@@ -1,5 +1,5 @@
 Wrapper script that manages packages download and Installation.
-It creates an additional log that could be use later on
+It creates an additional log that could be use later on.
 
 ## Usage: ./runGetPackage.sh tool_name
 1. cd to the repos root directory
