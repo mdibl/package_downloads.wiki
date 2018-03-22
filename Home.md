@@ -55,16 +55,16 @@ In addition to tool directories, the following are found under the package's roo
 * [[Configuration.default | Repos-Main-Configuration ]]
 * [[setup.sh | Repos-Setup-Script]]
 
-#### Used by the Package Manager to download/export packages
-* [[gitExportRepos.sh | Package-Git-Repos-Exporter ]]
-* [[download_package.sh | Package-Downloader ]]
-
 #### Used to get/set the version of the tool to install - Run before the package manager script
 * [[getToolVersion.sh | Package-Tool-Version-Getter]]
 * [[setToolVersion.sh | Package-Tool-Version-Setter]]
 
 #### Package Manager
 * [[runGetPackage.sh | Package-Manager]]
+
+#### Used by the Package Manager to download/export packages
+* [[gitExportRepos.sh | Package-Git-Repos-Exporter ]]
+* [[download_package.sh | Package-Downloader ]]
 
 #### Package Manager Helpers - 
 * [[install_package.sh | Package-Installer ]]
