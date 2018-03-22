@@ -8,7 +8,7 @@ In this tutorial we assume we are running all the scripts from the repos root.
 You have the following two options to start the tools install automation
 
 ### Option 1.  Running the Trigger Tool Install Script
-Wrapper script to call getToolVersion.sh/setToolVersion.sh and runGetPackage.sh scripts
+A wrapper script that calls getToolVersion.sh/setToolVersion.sh and runGetPackage.sh scripts
 To download and install the current version of the tool.
 If a second argument is specified, then it's used as the version to install.
 It triggers the install only if the specified tool version is not installed.
