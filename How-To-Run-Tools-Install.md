@@ -3,10 +3,11 @@ Make sure you've ran the setup script and updated the "Configuration" with the c
 
 Scripts can be ran either by proving the full path to the script, or
 from the repos's root directory.
-
 In this tutorial we assume we are running all the scripts from the repos root.
 
-### Running the Trigger Tool Install Script
+You have the following two options to start the tools install automation
+
+### 1.  Running the Trigger Tool Install Script
 Wrapper script to call getToolVersion.sh/setToolVersion.sh and runGetPackage.sh scripts
 To download and install the current version of the tool.
 If a second argument is specified, then it's used as the version to install.
@@ -19,7 +20,7 @@ Example 2: ./trigger_tool_install.sh bamtools v2.5.1
 
 ```
 
-### Running getToolVersion.sh/setToolVersion.sh and runGetPackage.sh scripts manually 
+### 2. Running getToolVersion.sh/setToolVersion.sh and runGetPackage.sh scripts manually 
 1) Get or Set The version of the tool to download
  ```
   Either by: 
