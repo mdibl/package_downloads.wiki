@@ -13,7 +13,7 @@ that is the name of the tool in the path set in the main Configuration (EXTERNAL
 
 Under each installed tool root directory, you will find:
 1. A file (current_release_NUMBER) that stores the latest version of this tool.  
-   this file is updated by getToolVersion.sh script
+   this file is updated by getToolVersion.sh/setToolVersion.sh scripts
 2. A directory for each version of this tool installed
 3. A symbolic with this tool name that points to the latest version installed 
 
