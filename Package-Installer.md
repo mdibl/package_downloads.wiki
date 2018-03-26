@@ -22,5 +22,6 @@ the latest release number for this tool
 ----------------
  1) Runs the dependency test
  2) Calls the right install script depending of the type of the install
-    - Installing from binaries or Installing from source
+    - If Installing from binaries then it calls the install_binaries.sh script
+    - If Installing from source then it calls the tool's Install.sh script
  3) Runs the Install check
