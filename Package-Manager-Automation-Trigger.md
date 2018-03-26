@@ -1,6 +1,11 @@
 A wrapper script to call getToolVersion.sh/setToolVersion.sh and runGetPackage.sh scripts
 To download and install the current version of the tool.
 
+## Usage: ./trigger_tool_install.sh tool_name [tool_version]
+
+cd to the repos root directory
+run ./trigger_tool_install.sh tool_name [tool_version]
+
 If a second argument is specified, then it's used as the version to install
 
 ## What it does:
