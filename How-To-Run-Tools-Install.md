@@ -66,4 +66,11 @@ specified in REPOS_TAG_PATTERN variable in the tool's specific config file.
 ```
  For example in bedtools_package.cfg, 
 the pattern Is  REPOS_TAG_PATTERN="^v[0-9]+\.[0-9]+\.[0-9]+$"
+
+Example 1: ./trigger_tool_install.sh bedtools v2.5.1
+is correct 
+
+Example 2: ./trigger_tool_install.sh bedtools 2.5.1
+is NOT correct 
+
 ```
