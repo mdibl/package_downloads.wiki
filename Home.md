@@ -59,6 +59,9 @@ In addition to tool directories, the following are found under the package's roo
 * [[getToolVersion.sh | Package-Tool-Version-Getter]]
 * [[setToolVersion.sh | Package-Tool-Version-Setter]]
 
+#### Package Manager Automation Trigger
+* [[trigger_tool_install.sh | Package-Manager-Automation-Trigger]]
+
 #### Package Manager
 * [[runGetPackage.sh | Package-Manager]]
 
