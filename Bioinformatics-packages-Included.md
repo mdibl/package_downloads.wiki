@@ -8,7 +8,7 @@ The following tools are includes
 
 ## Tools We Install From Binaries
 
-1. [[blat | Blat ]]
+1. [Blat][1]
 2. [[cufflinks | Cufflinks]]
 3. [[eigen | Eigen Libraries]]
 4. [[fastqc | Fastqc]]
@@ -21,6 +21,8 @@ The following tools are includes
 11. [[tophat | Tophat]]
 12. [[trimgalore |Trimgalore]]
 13. [[timmomatic | Trimmomatic ]]
+
+[1]:blat
 
 ## Tools We Install From Source
 
