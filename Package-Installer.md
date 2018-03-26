@@ -21,5 +21,6 @@ the latest release number for this tool
 ## What it does:
 ----------------
  1) Runs the dependency test
- 2) Calls the right install script
+ 2) Calls the right install script depending of the type of the install
+    - Installing from binaries or Installing from source
  3) Runs the Install check
