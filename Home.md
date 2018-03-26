@@ -24,6 +24,10 @@ Under each installed tool root directory, you will find:
 
 
 ## Dependencies 
+
+Assuming a Linux system , on the command line run the 'which' command
+with any of the following programs as argument to check it if it's installed.
+
 1. git (tested with version 1.8.3.1)
 2. sh
 3. wget (tested with GNU Wget 1.14 built on linux-gnu)
@@ -34,6 +38,9 @@ Under each installed tool root directory, you will find:
 8. pip
 9. virtualenv
 10. unzip
+
+For example:
+to check that git is installed run: **which git**
 
 ## Repos Organization 
 ### Tools 
