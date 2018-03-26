@@ -22,7 +22,7 @@ The following tools are includes
 12. [[trimgalore |Trimgalore]]
 13. [[timmomatic | Trimmomatic ]]
 
-[1]: /tree/master/blat/readme.md
+[1]: https://github.com/mdibl/package_downloads/tree/master/blat
 
 ## Tools We Install From Source
 
