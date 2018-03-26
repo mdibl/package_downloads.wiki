@@ -9,20 +9,32 @@ The following tools are includes
 ## Tools We Install From Binaries
 
 1. [Blat][1]
-2. [[cufflinks | Cufflinks]]
-3. [[eigen | Eigen Libraries]]
-4. [[fastqc | Fastqc]]
-5. [[jenkins | Jenkins]]
-6. [[kallisto | Kallisto]]
-7. [[picard | Picard]]
-8. [[salmon | Salmon]]
-9. [[samtools | Sammtools]]
-10. [[stringtie | Stringtie]]
-11. [[tophat | Tophat]]
-12. [[trimgalore |Trimgalore]]
-13. [[timmomatic | Trimmomatic ]]
+2. [Cufflinks][2]
+3. [Eigen Libraries][3]
+4. [Fastqc][4]
+5. [Jenkins][5]
+6. [Kallisto][6]
+7. [Picard][7]
+8. [Salmon][8]
+9. [Sammtools][9]
+10. [Stringtie][10]
+11. [Tophat][11]
+12. [Trimgalore][12]
+13. [Trimmomatic][13]
 
 [1]: https://github.com/mdibl/package_downloads/tree/master/blat
+[2]: https://github.com/mdibl/package_downloads/tree/master/cufflinks
+[3]: https://github.com/mdibl/package_downloads/tree/master/eigen
+[4]: https://github.com/mdibl/package_downloads/tree/master/fastqc
+[5]: https://github.com/mdibl/package_downloads/tree/master/jenkins
+[6]: https://github.com/mdibl/package_downloads/tree/master/kallisto
+[7]: https://github.com/mdibl/package_downloads/tree/master/picard
+[8]: https://github.com/mdibl/package_downloads/tree/master/salmon
+[9]: https://github.com/mdibl/package_downloads/tree/master/samtools
+[10]: https://github.com/mdibl/package_downloads/tree/master/stringtie
+[11]: https://github.com/mdibl/package_downloads/tree/master/tophat
+[12]: https://github.com/mdibl/package_downloads/tree/master/trimgalore
+[13]: https://github.com/mdibl/package_downloads/tree/master/trimmomatic
 
 ## Tools We Install From Source
 
