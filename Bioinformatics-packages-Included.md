@@ -22,7 +22,7 @@ The following tools are includes
 12. [[trimgalore |Trimgalore]]
 13. [[timmomatic | Trimmomatic ]]
 
-[1]:blat
+[1]:blat/readme.md
 
 ## Tools We Install From Source
 
