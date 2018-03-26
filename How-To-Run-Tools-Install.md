@@ -61,7 +61,7 @@ SOFTWARE_BASE/includes, SOFTWARE_BASE/lib64, SOFTWARE_BASE/lib as needed.
 
 **NOTE:**
 If you provide the tool_version argument, make sure the format follows the pattern 
-specified in REPOS_TAG_PATTERN variable in the tool's specific config file.
+specified in REPOS_TAG_PATTERN variable in the tool's specific config file (*_package.cfg).
 
 ```
  For example in bedtools_package.cfg, 
