@@ -16,6 +16,24 @@ Each tool/library package we maintain is a sub-directory under package_downloads
 12. [Trimgalore][12]
 13. [Trimmomatic][13]
 
+## Tools We Install From Source
+
+1. [Bamtools][14] 
+2. [Bedtools][15]
+3. [Bwa][16]
+5. [Bowtie][17]
+6. [Bowtie2][18]
+7. [Cutadapt][19]
+8. [Fastx Toolkit][20] 
+9. [Hisat2][21]
+10. [HtsLib][22]
+11. [Jsoncpp][23]
+12. [R-package][24]   
+13. [Sammtools][25]
+14. [Star][26]
+15. [Toil][27]
+
+
 [1]: https://github.com/mdibl/package_downloads/tree/master/blat
 [2]: https://github.com/mdibl/package_downloads/tree/master/cufflinks
 [3]: https://github.com/mdibl/package_downloads/tree/master/eigen
@@ -30,19 +48,17 @@ Each tool/library package we maintain is a sub-directory under package_downloads
 [12]: https://github.com/mdibl/package_downloads/tree/master/trimgalore
 [13]: https://github.com/mdibl/package_downloads/tree/master/trimmomatic
 
-## Tools We Install From Source
-
-1. [[bamtools |Bamtools]]  
-2. [[bedtools | Bedtools]]
-3. [[bwa |Bwa]]
-5. [[bowtie | Bowtie]]
-6. [[bowtie2 | Bowtie2]]
-7. [[cutadapt | Cutadapt]]
-8. [[fastx_toolkit| Fastx Toolkit]] 
-9. [[hisat2 | Hisat2]]
-10. [[htslib | HtsLib ]]
-11. [[jsoncpp  | Jsoncpp ]]
-12. [[ R  | R-package ]]   
-13. [[samtools | Sammtools]]
-14. [[star | Star ]]
-15. [[toil | Toil]]
+[14]: https://github.com/mdibl/package_downloads/tree/master/bamtools
+[15]: https://github.com/mdibl/package_downloads/tree/master/bedtools
+[16]: https://github.com/mdibl/package_downloads/tree/master/bwa
+[17]: https://github.com/mdibl/package_downloads/tree/master/bowtie
+[18]: https://github.com/mdibl/package_downloads/tree/master/bowtie2
+[19]: https://github.com/mdibl/package_downloads/tree/master/cutadapt
+[20]: https://github.com/mdibl/package_downloads/tree/master/fastx_toolkit
+[21]: https://github.com/mdibl/package_downloads/tree/master/hisat2
+[22]: https://github.com/mdibl/package_downloads/tree/master/htslib
+[23]: https://github.com/mdibl/package_downloads/tree/master/jsoncpp
+[24]: https://github.com/mdibl/package_downloads/tree/master/R
+[25]: https://github.com/mdibl/package_downloads/tree/master/samtools
+[26]: https://github.com/mdibl/package_downloads/tree/master/star
+[27]: https://github.com/mdibl/package_downloads/tree/master/toil
