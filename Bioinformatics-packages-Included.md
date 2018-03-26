@@ -1,10 +1,4 @@
-Each tool/library package is a sub-directory with the following structure:
-
-1. The install script: Install
-2. The dependencies config file: dependencies.cfg
-3. The tool's main config file : tool_name_repos.cfg  
-
-The following tools are includes 
+Each tool/library package we maintain is a sub-directory under package_downloads root directory
 
 ## Tools We Install From Binaries
 
