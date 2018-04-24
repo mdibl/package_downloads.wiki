@@ -22,6 +22,11 @@ Example 2: ./trigger_tool_install.sh bamtools v2.5.1
 The above command tells the trigger script to install version v2.5.1
 ```
 
+In some cases where we can't automate the process that gets the tool's current version, it's
+recommended to run the trigger with the version argument in addition to the tool name as shown in Example 2 above.
+
+One such case is Trimmomatic - 
+
 ### Option 2. Running getToolVersion.sh/setToolVersion.sh and runGetPackage.sh scripts manually 
 1) Get or Set The version of the tool to download
  ```
