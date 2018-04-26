@@ -21,6 +21,7 @@ Under each installed tool root directory, you will find:
 * [[How To Install This Repos| How-To-Install-This-Repos]]
 * [[How To Run Tools Install | How-To-Run-Tools-Install]]
 * [[Bioinformatics packages Included | Bioinformatics-packages-Included]]
+* [[How To Add A New Tool | Adding-A-New-Tool ]]
 
 
 ## Dependencies 
