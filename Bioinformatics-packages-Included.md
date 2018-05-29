@@ -1,5 +1,7 @@
 Each tool/library package we maintain is a sub-directory under package_downloads root directory.
 
+## Package Types
+
 We have the following types of packages --
 1) The package has no git repos - version check using release notes - 
    - **Blat** ( install done from binaries)
