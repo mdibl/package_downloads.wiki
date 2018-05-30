@@ -69,6 +69,7 @@ We have the following categories of packages --
 13. [Sammtools][25]
 14. [Star][26]
 15. [Toil][27]
+16. [RSEM][28]
 
 
 [1]: https://github.com/mdibl/package_downloads/tree/master/blat
@@ -99,3 +100,4 @@ We have the following categories of packages --
 [25]: https://github.com/mdibl/package_downloads/tree/master/samtools
 [26]: https://github.com/mdibl/package_downloads/tree/master/star
 [27]: https://github.com/mdibl/package_downloads/tree/master/toil
+[28]: https://github.com/mdibl/package_downloads/tree/master/rsem
