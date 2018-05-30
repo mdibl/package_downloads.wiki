@@ -1,8 +1,8 @@
 Each tool/library package we maintain is a sub-directory under package_downloads root directory.
 
-## Package Types
+## Package Categories
 
-We have the following types of packages --
+We have the following categories of packages --
 1) The package has no git repos - version check using release notes - 
    - **Blat** ( install done from binaries)
    - **R**   (install running a set of commands)
