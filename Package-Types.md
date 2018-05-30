@@ -3,11 +3,11 @@ Each tool/library package we maintain is a sub-directory under package_downloads
 ## Package Categories
 
 We have the following categories of packages --
-1) The package has no git repos - version check using release notes - 
+1) The package has no git repos - we get the release version from static files - 
    - **Blat** ( install done from binaries)
    - **R**   (install running a set of commands)
 
-2) The package has a git repos but the git repos does not tag new releases - version check using release notes  -
+2) The package has a git repos but the git repos does not tag new releases - we get the release version from static files-
     - **Hisat2**  ( install from source running a set of commands)
     - **Trimmomatic** ( install done from binaries)
 
@@ -22,10 +22,9 @@ We have the following categories of packages --
     - **Samtools**
     - **Star**
     - **Toil**
-4)  The package has a git repos with release tags - But package version  downloaded from site 
+4)  The package has a git repos with release tags - But package version downloaded from site 
     - Boost (install from source running a set of commands)
-     - Fastx_toolkit (install from source running a set of commands)
-
+    - Fastx_toolkit (install from source running a set of commands)
     -  **Eigen** (install done from binaries/libraries)
     - **Cufflinks**  ( install done from binaries)
     - **Fastqc** ( install done from binaries)
