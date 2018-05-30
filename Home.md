@@ -20,7 +20,7 @@ Under each installed tool root directory, you will find:
 ## Getting Started
 * [[How To Install This Repos| How-To-Install-This-Repos]]
 * [[How To Run Tools Install | How-To-Run-Tools-Install]]
-* [[Bioinformatics packages Included | Bioinformatics-packages-Included]]
+* [[Bioinformatics Package Categories | Package-Types]]
 * [[How To Add A New Tool | How-To-Add-A-New-Tool ]]
 
 
