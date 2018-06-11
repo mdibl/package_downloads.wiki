@@ -47,11 +47,10 @@ We have the following categories of packages --
 6. [Kallisto][6]
 7. [Picard][7]
 8. [Salmon][8]
-9. [Sammtools][9]
-10. [Stringtie][10]
-11. [Tophat][11]
-12. [Trimgalore][12]
-13. [Trimmomatic][13]
+9. [Stringtie][10]
+10. [Tophat][11]
+11. [Trimgalore][12]
+12. [Trimmomatic][13]
 
 ## Tools We Install From Source
 
