@@ -33,12 +33,13 @@ with any of the following programs as argument to check it if it's installed.
 2. sh
 3. wget (tested with GNU Wget 1.14 built on linux-gnu)
 4. make
-5. cmake
+5. cmake (version 3.5 or higher)
 6. tar
 7. locate
 8. pip
 9. virtualenv
 10. unzip
+11. curses, nurses 
 
 For example:
 to check that git is installed run: **which git**
