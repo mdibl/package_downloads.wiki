@@ -39,7 +39,8 @@ with any of the following programs as argument to check it if it's installed.
 8. pip
 9. virtualenv
 10. unzip
-11. curses, nurses 
+11. curses, ncurses 
+12. libgfortran
 
 For example:
 to check that git is installed run: **which git**
