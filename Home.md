@@ -40,6 +40,9 @@ with any of the following programs as argument to check it if it's installed.
 9. virtualenv
 10. unzip
 11. curses, ncurses 
+ ```
+  sudo yum install ncurses-devel ncurses
+ ```
 12. libgfortran
 
 For example:
