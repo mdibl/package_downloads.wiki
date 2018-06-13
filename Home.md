@@ -56,6 +56,10 @@ sudo yum install readline readline-devel
 ```
  sudo yum install  pcre pcre-devel
 ```
+15. tbb, tbb-devel (bowtie uses)
+```
+sudo yum install  tbb tbb-devel
+```
 For example:
 to check that git is installed run: **which git**
 
