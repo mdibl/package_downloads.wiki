@@ -60,6 +60,10 @@ sudo yum install readline readline-devel
 ```
 sudo yum install  tbb tbb.i686 tbb-devel
 ```
+16. gnu plot
+```
+sudo yum install gnuplot
+```
 For example:
 to check that git is installed run: **which git**
 
