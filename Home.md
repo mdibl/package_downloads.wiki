@@ -43,7 +43,10 @@ with any of the following programs as argument to check it if it's installed.
  ```
   sudo yum install ncurses-devel ncurses
  ```
-12. libgfortran
+12. libgfortran, gcc-gfortran
+```
+ sudo yum install  gcc-gfortran libgfortran
+```
 
 For example:
 to check that git is installed run: **which git**
