@@ -43,6 +43,7 @@ with any of the following programs as argument to check it if it's installed.
  ```
   sudo yum install ncurses-devel ncurses
  ```
+R dependencies 
 12. libgfortran, gcc-gfortran, gcc-objc
 ```
  sudo yum install  gcc-gfortran libgfortran gcc-objc
@@ -50,6 +51,10 @@ with any of the following programs as argument to check it if it's installed.
 13. readline, readline-devel
 ```
 sudo yum install readline readline-devel
+```
+14. pcre, pcre-devel (version >= 8.20)
+```
+ sudo yum install  pcre pcre-devel
 ```
 For example:
 to check that git is installed run: **which git**
