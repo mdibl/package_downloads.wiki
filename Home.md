@@ -43,9 +43,9 @@ with any of the following programs as argument to check it if it's installed.
  ```
   sudo yum install ncurses-devel ncurses
  ```
-12. libgfortran, gcc-gfortran
+12. libgfortran, gcc-gfortran, gcc-objc
 ```
- sudo yum install  gcc-gfortran libgfortran
+ sudo yum install  gcc-gfortran libgfortran gcc-objc
 ```
 
 For example:
