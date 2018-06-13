@@ -47,7 +47,10 @@ with any of the following programs as argument to check it if it's installed.
 ```
  sudo yum install  gcc-gfortran libgfortran gcc-objc
 ```
-
+13. readline, readline-devel
+```
+sudo yum install readline readline-devel
+```
 For example:
 to check that git is installed run: **which git**
 
