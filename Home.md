@@ -9,7 +9,8 @@ download and install it locally.
 ## What It Does
 
 For each package installed,the automation creates a root directory 
-that is the name of the tool in the path set in the main Configuration (EXTERNAL_SOFTWARE_BASE).
+that is the name of the tool in the path defined by our standards - 
+The path is set in the main Configuration (EXTERNAL_SOFTWARE_BASE).
 
 Under each installed tool root directory, you will find:
 1. A file (current_release_NUMBER) that stores the latest version of this tool.  
